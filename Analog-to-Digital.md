@@ -10,6 +10,7 @@ STEP:
 * sudo i2cset -y 0 0x48 0x02 # this will change it to be focused on pin 2 rather than pin 0 by default
 
 Explaination on i2c:
+
 https://www.waveshare.com/wiki/Raspberry_Pi_Tutorial_Series:_I2C
 https://onion.io/2bt-digging-into-i2cget-and-i2cset/
 
