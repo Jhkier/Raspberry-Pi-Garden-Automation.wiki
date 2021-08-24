@@ -9,10 +9,12 @@ STEP:
 * sudo i2cget -y 0 0x48  #shows all pins active on input 0 and device 0x48
 * sudo i2cset -y 0 0x48 0x02 # this will change it to be focused on pin 2 rather than pin 0 by default
 
+
 Explaination on i2c:
+* https://www.waveshare.com/wiki/Raspberry_Pi_Tutorial_Series:_I2C
+* https://onion.io/2bt-digging-into-i2cget-and-i2cset/
 
-https://www.waveshare.com/wiki/Raspberry_Pi_Tutorial_Series:_I2C
-https://onion.io/2bt-digging-into-i2cget-and-i2cset/
 
-very helpful on structure
-https://www.waveshare.com/wiki/Raspberry_Pi_Tutorial_Series:_I2C
+Additional resources:
+* https://rayshobby.net/wordpress/announcing-opensprinkler-pi-v1-2/
+* http://blog.chrysocome.net/2012/12/i2c-analog-to-digital-converter.html
