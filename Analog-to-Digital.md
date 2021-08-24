@@ -10,6 +10,25 @@ STEP:
 * sudo i2cset -y 0 0x48 0x02 # this will change it to be focused on pin 2 rather than pin 0 by default
 
 
+
+ sudo i2cdetect -l    #this will tell you which channels on the pi are active (sca_0 or sca_1)
+ sudo i2cdetect 0       # will read which adc devices are acctive on channel 0
+ 
+
+ sudo i2cdetect -l    #this will tell you which channels on the pi are active (sca_0 or sca_1)
+ sudo i2cdetect 0       # will read which adc devices are acctive on channel 0
+ 
+
+*      0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
+* 00:          -- -- -- -- -- -- -- -- -- -- -- -- -- 
+* 10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+* 20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+* 30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+* 40: -- -- -- -- -- -- -- -- 48 49 -- -- -- -- -- --       #this will show that there is an ADC device PCF8591T is attached
+* 50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+* 60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
+* 70: -- -- -- -- -- -- -- --  
+
 Explaination on i2c:
 * https://www.waveshare.com/wiki/Raspberry_Pi_Tutorial_Series:_I2C
 * https://onion.io/2bt-digging-into-i2cget-and-i2cset/
