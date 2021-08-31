@@ -37,3 +37,4 @@ Explaination on i2c:
 Additional resources:
 * https://rayshobby.net/wordpress/announcing-opensprinkler-pi-v1-2/
 * http://blog.chrysocome.net/2012/12/i2c-analog-to-digital-converter.html
+* https://bc-robotics.com/tutorials/raspberry-pi-irrigation-control-part-2/
