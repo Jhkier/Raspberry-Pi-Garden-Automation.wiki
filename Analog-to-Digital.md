@@ -29,6 +29,10 @@ STEP:
 * 60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 
 * 70: -- -- -- -- -- -- -- --  
 
+
+After considerable effort, I've moved to ADS1015 Analog reader as it appears more accurate and encounters much less error....
+The problem with ADS1015 is that the pythoncity library is much more complex and comprehensive.
+
 Explaination on i2c:
 * https://www.waveshare.com/wiki/Raspberry_Pi_Tutorial_Series:_I2C
 * https://onion.io/2bt-digging-into-i2cget-and-i2cset/
